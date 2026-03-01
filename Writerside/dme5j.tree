@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE instance-profile
+        SYSTEM "https://resources.jetbrains.com/writerside/1.0/product-profile.dtd">
+
+<instance-profile id="dme5j"
+                 name="dotNET Microservices en 5 jours"
+                 start-page="jour-1.md">
+
+    <toc-element topic="jour-1.md">
+        <toc-element topic="jour-1-lab.md"/>
+    </toc-element>
+    <toc-element topic="jour-2.md">
+        <toc-element topic="jour-2-lab.md"/>
+    </toc-element>
+    <toc-element topic="jour-3.md">
+        <toc-element topic="jour-3-lab.md"/>
+    </toc-element>
+    <toc-element topic="jour-4.md">
+        <toc-element topic="jour-4-lab.md"/>
+    </toc-element>
+    <toc-element topic="jour-5.md">
+        <toc-element topic="jour-5-lab-final.md"/>
+    </toc-element>
+</instance-profile>
